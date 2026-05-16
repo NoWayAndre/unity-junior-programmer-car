@@ -14,7 +14,7 @@ A 3D driving game where the player navigates a vehicle through a series of obsta
 
 ## What I'd Build Next
 If I continued this project I would:
-- Mkae the road circular and add a lap timer with a high score system using persistent data
+- Make the road circular and add a lap timer with a high score system using persistent data
 - Introduce dynamic obstacles that move on a set path using lerp/coroutines
 - Build a simple main menu and game over screen using Unity's UI system
 
